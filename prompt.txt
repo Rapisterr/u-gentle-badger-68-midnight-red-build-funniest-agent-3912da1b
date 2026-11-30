@@ -1,0 +1,1 @@
+Each entrant writes a single line of text, the excuse an AI coding agent offers at midnight while the build is still red.
